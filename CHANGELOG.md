@@ -1,5 +1,13 @@
 # SyncStream 2.0 - Releases
 
+## v2.3.33 - 2026-12-11
+
+- Includes everything in 2.3.32
+- Table: a card thrown at the LEFT edge now bounces back and stays on the table, as at the bottom edge (before it flew off to the front wall); even a hard throw that rebounds off the left edge stays on the table. Cards thrown to the top or the right go to the walls as before
+- Objects (discs): no extra touch while a disc stands on the table. The disc's three feet are hidden from the screen from the first moment its shape is recognised (not only after the landing is confirmed); a foot that was already pressing something is let go without a click; the mouse that Windows makes from a touch no longer reaches the screen while anything touches the glass; and a film's scrub bar takes the visitor's finger, never a foot
+- Table: the black overlay over the background film is now 55 % dark (it was 80 %), on every screen. The walls keep theirs
+- A test run on the development PC no longer marks the site's media as synced in the CMS
+
 ## v2.3.32 - 2026-11-25
 
 - Includes everything in 2.3.31

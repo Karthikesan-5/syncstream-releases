@@ -1,5 +1,11 @@
 # SyncStream 2.0 - Releases
 
+## v2.3.34 - 2026-12-11
+
+- Includes everything in 2.3.33
+- Objects (discs): the extra touch beside a standing disc is now ignored. The new touch display reports a touch that is no finger about a disc-width beside a standing disc (Windows' own touch markers show it, so it comes from the display). A touch that lands near a standing disc and stays still for 0.6 s is now taken for that stray: the screen no longer sees it, a press it was holding is let go without a click, and the visitor's taps on the pictures and films come through again. Taps, drags and fingers further from the disc work as before
+- The table's disc report to the CMS now also counts the stray touches it hid (S)
+
 ## v2.3.33 - 2026-12-11
 
 - Includes everything in 2.3.32

@@ -1,5 +1,18 @@
 # SyncStream 2.0 - Releases
 
+## v2.3.35 - 2026-12-14
+
+- Includes everything in 2.3.34
+- Home: the text lines on the right (IDEAS / TECHNOLOGY / PEOPLE / EXPERIENCES and A BRIGHTER / TOMORROW / THROUGH / EXPERIENCES) now all start on one line, and the motto block stands under the word block. Cause: the letter spacing was also put after each line break, so every line after the first started two spaces in; now each line is spaced on its own (the left title's CENTRE now also starts under OUR EXPERIENCE)
+- Home carousel: the scroll follows the finger from the first touch (no dead zone, no lag), a flick carries on smoothly with its own speed and settles on the nearest card without stopping half-way; the ends give a soft rubber stretch
+- Page media strip (pictures, films, PDFs): a swipe never opens an item any more, and the first tap after a swipe opens it at once; the strip moves exactly under the finger from the first touch and coasts with the swipe's real speed. The push of a thumbnail to the walls is unchanged
+- Volume: one volume control only, inside the film controls. The speaker key opens the level in the control bar itself (mute, minus, the level bar, plus and the percentage) in place of the time bar, so nothing covers the film controls; it folds back by itself after 4 s or on a touch elsewhere. The task bar's separate volume key is gone
+- Dashboard: the 1X2 layout is removed - 2X5 and 1X1 stand centred
+- Dashboard 2X5: PRESET now starts a blank board, and the thumbnail rack shows on DYNAMIC only. PRESET 1-5 stand on the left of the wall map, all five in the same font with fixed labels: a tap puts that preset's ten pages up (five across each row of the two walls); holding a PRESET key for 3 s saves the board as it stands into that preset (a bar fills along the key, then the key flashes and stays lit). Every preset can be overwritten; an empty board is never saved. Pages can still be taken off with their X, and swapped: drag a tile on the wall map onto another tile, on the same wall or across
+- Presets are kept in the CMS (new table syncstream_dashboard_presets, shown read-only on the console's Webpages page) and on the table, so they work offline; PRESET 1 = the ten SVEISA brand dashboards in order, PRESET 2 = the ten websites of the old preset
+- Walls: an empty tile of the 2X5 board is blank - no more 'SLOT nn - ASSIGN IN THE CMS' words
+- Websites kept logged in: the ten SVEISA brand dashboards (CHARLOTTE TILBURY, FOOTLOCKER, NEW BALANCE, JOLLIBEE, MAC, TOMFORD, JOMALONE, SIZZLIN STEAK, CLINIQUE, ESTEE LAUDER) are on the webpage list, each with its own remembered login on the table and on the walls (console: Keep login). Log each brand in once from the table while its page is live on a wall: what is typed on the table's copy is typed on the wall's copy too (sent to the walls' PC only). No password is stored in the CMS or in the program. All other websites stay private as before
+
 ## v2.3.34 - 2026-12-11
 
 - Includes everything in 2.3.33

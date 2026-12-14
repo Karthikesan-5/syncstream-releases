@@ -1,5 +1,15 @@
 # SyncStream 2.0 - Releases
 
+## v2.3.36 - 2026-12-14
+
+- Includes everything in 2.3.35
+- Wall film no longer switches off while the sound is turned down. Cause: three quick presses on the volume key were taken for the table's three-tap 'clear the walls' gesture (it only ignored real buttons). Now a press on a card, its film controls, the volume level, a strip, the dashboard, a page or the keyboard never counts; three taps on bare glass still clear the walls. The same fault emptied both walls when the dashboard's wall map was tapped quickly
+- Dashboard 2X5: a tap on a thumbnail does nothing; a swipe UP from the thumbnail row throws the page straight to the next free tile on a wall - no page in the middle first. The lifted thumbnail follows the finger, the wall it points at lights on the map, and it flies into that wall as the page lands. Swiped towards the right part of the map it goes to the right wall
+- Dashboard: double tap a page on the wall map (DYNAMIC or PRESET) and it opens in a small screen in the middle of the table, live and in step with that wall - what you do on it happens on the wall too, and back. A single tap opens nothing. Double tap the page for full screen (double tap again to come back); the X or a tap beside it closes it, and the page stays on the wall
+- Keyboard: the table has its own on-screen keyboard. It rises by itself when a text box on a page is touched and stays up while you move between boxes (name, then password); the keyboard key next to the X opens or folds it any time, and it folds with its HIDE key, when the page is closed, or when the page moves on after LOG IN. Letters, capitals, numbers, symbols for passwords, TAB, ENTER, arrows and a held delete; the page moves up above it while typing
+- Typing reaches the wall: everything typed on the table's small screen - a login page too - is typed on the wall's copy at the same moment, and pressing LOG IN on the table presses it on the wall. Every key is numbered: the wall types each one exactly once and in the order typed, never twice or three times. Keys now reach both pages one at a time in a real keyboard's order (a fast typist could lose a letter after a delete before). The keys go straight to the walls PC, never to the whole network
+- One login for table and walls: log in to a SVEISA brand once on the table (double tap it on the wall map, type the login, press LOG IN). The wall's copy logs in with it at the same time; if it did not, a few seconds later the table hands its login to the wall's copy, which reloads logged in. Both keep the login through restarts, and each of the 10 brands keeps its own login
+
 ## v2.3.35 - 2026-12-14
 
 - Includes everything in 2.3.34

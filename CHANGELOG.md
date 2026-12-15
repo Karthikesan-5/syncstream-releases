@@ -1,5 +1,15 @@
 # SyncStream 2.0 - Releases
 
+## v2.3.37 - 2026-12-15
+
+- Includes everything in 2.3.36
+- Dashboard 2X5: a tap on a thumbnail brings the page to the middle again, and from there it is swiped to a wall like a picture from the carousel - up for the front wall, right for the right wall. As it goes it flies off toward that wall and leaves the middle; its tile springs up on the wall map. The swipe-up straight from the thumbnail row is gone. Tapping a second thumbnail while one is in the middle sets the first down as a card on the table, as before
+- Dashboard wall map: no more drag and drop of the tiles - a finger moving a little on a tile no longer lifts it, which is what swallowed most double taps. A double tap on a page's tile now opens it in the middle at its normal size (the first tap gives the tile a short glow); double tap the page for full screen and again to come back. Taps are read from the finger's presses, with room for a finger that wanders a little on the glass
+- Keyboard: touching the e-mail or password box of a login page (SVEISA) now raises the keyboard by itself - the browser never reported those two kinds of box, so the table asks the page which box has the focus. The keyboard has @ and . on its first row
+- Keyboard key: still next to the X, but now well clear of it with a finger-sized touch area (it sat 6 units from the X before, and a press often closed the page). It glows while the keyboard is up. A touch that just misses the page or its keys no longer closes the middle view; a tap well beside it still does
+- Double tap on the page in the middle: more room in time and distance for a real finger on the 4K glass
+- Dashboard DYNAMIC: the PRESET 1-5 keys on the left no longer show - they appear only after PRESET is chosen
+
 ## v2.3.36 - 2026-12-14
 
 - Includes everything in 2.3.35

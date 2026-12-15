@@ -1,5 +1,12 @@
 # SyncStream 2.0 - Releases
 
+## v2.3.39 - 2026-12-15
+
+- Includes everything in 2.3.38
+- SVEISA links open the brand's Dashboard: once logged in, the page goes straight to the page of its link (the site's own start page after a login was Displays) - on the table and on the walls
+- SVEISA login kept on the table and the walls: the table hands the walls its whole login (the site's own logged-in mark as well as its cookies), so the wall's copy is logged in too and does not fall back to the login screen; changing a link's page inside SVEISA keeps the same kept login
+- Wall map pictures: a SVEISA page is pictured once it is logged in and has drawn (never its login screen), and its tile on the wall map shows the picture straight away
+
 ## v2.3.38 - 2026-12-15
 
 - Includes everything in 2.3.37

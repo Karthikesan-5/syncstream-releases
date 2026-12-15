@@ -1,5 +1,12 @@
 # SyncStream 2.0 - Releases
 
+## v2.3.38 - 2026-12-15
+
+- Includes everything in 2.3.37
+- Page in the middle of the dashboard: the dark veil behind it could sit IN FRONT of the page instead of behind it, so a finger on the keyboard key, the X, the full-screen key or the page itself landed on the veil and did nothing. The veil now always sits behind the page
+- Login boxes, like a tablet: touching the e-mail or password box puts the cursor in it and the keyboard rises; a touch on the page outside the boxes takes the cursor out and the keyboard goes down by itself (on the pages kept logged in, such as SVEISA). A keyboard opened with the keyboard key stays until it is folded
+- Film controls: they show only while a video is open on the table. When the video is closed or sent to a wall, the control bar goes too, instead of staying over the carousel (the wall film is no longer paused or turned up from the table after it has been sent)
+
 ## v2.3.37 - 2026-12-15
 
 - Includes everything in 2.3.36

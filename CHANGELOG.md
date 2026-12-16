@@ -1,5 +1,11 @@
 # SyncStream 2.0 - Releases
 
+## v2.3.40 - 2026-12-16
+
+- Includes everything in 2.3.39
+- Film controls follow the film to the wall: a video swiped onto the wall keeps its control bar on the table (play/pause, seek, volume, loop), driving the film on the wall. The bar goes by itself once that film has left the wall (closed or replaced there, or cleared), so it never stays over the carousel
+- BACK on the table takes the walls back too: whatever was swiped onto the walls is cleared from them as the table steps back one place, the same as the wall's own BACK key
+
 ## v2.3.39 - 2026-12-15
 
 - Includes everything in 2.3.38

@@ -1,5 +1,11 @@
 # SyncStream 2.0 - Releases
 
+## v2.3.41 - 2026-12-17
+
+- Includes everything in 2.3.40
+- RFID app switch: a tag can open another software. While the tag lies on the reader the table closes into black, the software starts and is shown over the whole screen at the screen's own resolution; lifting the tag closes it and SyncStream comes back on its home page. The software is taken from the RFID Apps folder beside SyncStream.exe (a shortcut, a program, or the software's whole folder)
+- RFID tags: tag 49007c680b opens MAP2VIZ HOST; no tag opens the WEBGL FLUID any more (the fluid page itself stays in the dashboard)
+
 ## v2.3.40 - 2026-12-16
 
 - Includes everything in 2.3.39

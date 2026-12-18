@@ -1,5 +1,12 @@
 # SyncStream 2.0 - Releases
 
+## v2.3.42 - 2026-12-17
+
+- Includes everything in 2.3.41
+- RFID app switch: a tag laid down again in the moment SyncStream comes back (as it opens out of black) is taken at once - in 2.3.41 it was missed and that tag was then ignored until SyncStream was restarted
+- RFID app switch: a tag lifted in the last moment before the software appears no longer shows the software for a blink; and a fault in the hand-over can never leave the table black or without touch - the software is closed and SyncStream is put back
+- RFID app switch: while the other software is on the table, SyncStream idles at its usual pace (about 60 steps a second) - in 2.3.41 it ran flat out on one processor core beside the software it had handed the table to
+
 ## v2.3.41 - 2026-12-17
 
 - Includes everything in 2.3.40

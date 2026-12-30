@@ -1,5 +1,12 @@
 # SyncStream 2.0 - Releases
 
+## v2.3.43 - 2026-12-30
+
+- Includes everything in 2.3.42
+- Film controls: ONE volume button. The opened volume control no longer brings a second speaker button with it - it shows minus, the level bar, plus and the percentage only
+- Film controls: the one speaker button does both - the first tap opens the level, a tap on it while the level is open mutes / unmutes the film (the button shows the crossed speaker). The level closes by itself 4 seconds after the last touch, or on a touch anywhere else
+- Film controls: the level bar is longer (it takes the room of the removed button); a wall film's mute shows on the button at once
+
 ## v2.3.42 - 2026-12-17
 
 - Includes everything in 2.3.41
